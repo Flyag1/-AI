@@ -1,0 +1,15 @@
+# FileBrowser Quantum Windows 配置模板
+# 用法：复制为 D:\PrivateAI\FileBrowser\config.yaml 后按实际盘符修改
+# 本模板不含密码；第一次启动时控制台会打印一次性管理员密码，登录后立刻改强密码并开启两步验证
+
+http:
+  port: 8088
+
+server:
+  sources:
+    - path: D:/PrivateAI/Files
+      config:
+        defaultEnabled: true
+
+auth:
+  adminUsername: AG

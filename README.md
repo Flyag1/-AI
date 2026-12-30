@@ -71,3 +71,10 @@ $ram=[math]::Round((Get-CimInstance Win32_ComputerSystem).TotalPhysicalMemory/1G
 - 不要把账号密码写进本仓库
 - 不要把 RAGFlow 后台直接暴露到公网
 - 执行 `docker compose down` 时不要随意加 `-v`，该参数会删除数据卷
+
+## 仓库目录索引
+
+- [文档总索引](docs/README.md)
+- [FileBrowser Quantum 说明与配置](docs/filebrowser-quantum/README.md)
+- [文件分类管理规范](docs/filebrowser-quantum/文件分类管理规范.md)
+- [2026-12-30 免费私人文件与 AI 知识库方案](docs/plans/2026-12-30-免费私人文件与AI知识库方案.md)
